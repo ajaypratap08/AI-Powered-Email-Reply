@@ -1,0 +1,11 @@
+/* Custom identifier for our injected button */
+.ai-reply-button {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Make it look faded and unclickable when the API request is in flight */
+.ai-reply-button[disabled] {
+  opacity: 0.6;
+  pointer-events: none;
+  cursor: not-allowed;
+}
